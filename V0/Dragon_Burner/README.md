@@ -180,6 +180,7 @@ For Klicky support see following sites for implementation:
 - 1 x 3010 24v axial fan for hotend cooling
 - 3 x LEDs for logo and nozzle lights (optional, can be a mixture of NeoPixels and/or Sequins)
 - 2 x 2.5mm nylon zip ties for cable management
+- 1 x Short length of normal PTFE bowden tubing (4mm OD ~2mm ID) (probably between 1cm-4cm, to route from the extruder to the hotend)
 
 #### Hotend specific BOM:
 
@@ -313,7 +314,9 @@ Attach the hotend to the hotend specific mount:
 
 ![hotendmount](images/hotendmount.png)
 
-Attach the extruder to the extruder specific mount into the hotend mount:
+Test fit the extruder and the hotend assemblies around a short length of PTFE (bowden) tube. Cut the tube to the appropriate length to form a path between the outlet of the extruder and the inlet of the hotend when the two assemblies are bolted together.
+
+Attach the extruder to the extruder specific mount into the hotend mount, with the PTFE tube sandwiched between them:
 
 ![extrudermount](images/extrudermount.png)
 
